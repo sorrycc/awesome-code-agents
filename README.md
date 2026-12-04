@@ -6,6 +6,7 @@ English | [中文](README.zh-CN.md)
 
 ## AI-Enhanced IDEs & Editors
 
+- **[ATX Arxion](https://atxinstitute.com/products/atx-arxion)** - Governed AI coding agent platform that executes built-in Flows or external agents (Claude Code, Codex, Copilot CLI, Gemini CLI, Junie) in isolated Git worktrees with code-enforced guardrails, automated scanner/test rollback, human approval gates, and tamper-evident audit logs.
 - **[Cursor](https://cursor.com/)**, AI-powered VS Code fork with intelligent autocomplete and agentic editing
 - **[Windsurf](https://windsurf.com/)**, AI-powered IDE from Codeium with "Cascade Flow" AI agents
 - **[Kiro](https://kiro.dev/)**, AWS experimental agentic IDE using spec-driven development
@@ -52,6 +53,8 @@ English | [中文](README.zh-CN.md)
 
 ## Enterprise & Platform Solutions
 
+- **[ATX Arxion](https://atxinstitute.com/products/atx-arxion)** - Self-hosted, governed AI coding agent platform that executes built-in or external agents. Design your development cycle on a canvas with drag and drop flows. AI agents run it, guardrails check every change.
+  <img width="1123" height="491" alt="image" src="https://github.com/user-attachments/assets/fe19f9eb-400a-42f4-bfc6-147926b05fc5" />
 - **[Codex](https://openai.com/codex/)**, OpenAI's AI coding model series with cloud-based agents and CLI tools
 - **[Devin](https://cognition.ai/)**, Cognition Labs' autonomous AI software engineer for complex development tasks
 - **[Replit](https://replit.com/)**, AI-powered browser IDE with Agent for building apps from natural language descriptions
