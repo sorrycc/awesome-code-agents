@@ -61,3 +61,4 @@
 ## 专用工具
 
 - **[RepoPrompt](https://repoprompt.com/)**，macOS 原生应用，用于 AI 优化的文件管理和代码迭代
+- **[Orkas](https://orkas.ai/agents/product-developer/?lang=zh&source=gh_sorrycc)**，开源桌面工作区，基于本地项目文件协调专业 Agent 与编程智能体

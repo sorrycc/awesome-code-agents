@@ -61,3 +61,4 @@ English | [中文](README.zh-CN.md)
 ## Specialized Tools
 
 - **[RepoPrompt](https://repoprompt.com/)**, macOS native app for AI-optimized file management and code iteration
+- **[Orkas](https://orkas.ai/agents/product-developer/?source=gh_sorrycc)**, Open-source desktop workspace coordinating specialist and coding agents with local project files
