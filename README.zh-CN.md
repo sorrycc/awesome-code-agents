@@ -60,4 +60,5 @@
 
 ## 专用工具
 
+- **[AgentDo](https://ad9.ai/zh/)**，原生 Rust 桌面工作台，支持 22 款本地 AI 工具一键排障优化与 1 秒回滚
 - **[RepoPrompt](https://repoprompt.com/)**，macOS 原生应用，用于 AI 优化的文件管理和代码迭代

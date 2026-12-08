@@ -60,4 +60,5 @@ English | [中文](README.zh-CN.md)
 
 ## Specialized Tools
 
+- **[AgentDo](https://ad9.ai/en/)**, Native Rust desktop workspace to repair & optimize 22 local AI coding tools with 1s rollback
 - **[RepoPrompt](https://repoprompt.com/)**, macOS native app for AI-optimized file management and code iteration
