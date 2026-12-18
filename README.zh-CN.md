@@ -61,3 +61,4 @@
 ## 专用工具
 
 - **[RepoPrompt](https://repoprompt.com/)**，macOS 原生应用，用于 AI 优化的文件管理和代码迭代
+- **[Dockazor](https://www.dockazor.com/)**，Mac 应用。智能体用它自己的 CLI 跑，每个任务单独一个 git worktree。
