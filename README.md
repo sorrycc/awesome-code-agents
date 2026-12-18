@@ -61,3 +61,4 @@ English | [中文](README.zh-CN.md)
 ## Specialized Tools
 
 - **[RepoPrompt](https://repoprompt.com/)**, macOS native app for AI-optimized file management and code iteration
+- **[Dockazor](https://www.dockazor.com/)**, Mac app that runs the agent's own CLI, one git worktree per task.
